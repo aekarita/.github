@@ -1,1 +1,1 @@
-# .github
+I'm a junior programmer.

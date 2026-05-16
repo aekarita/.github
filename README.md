@@ -1,1 +1,1 @@
-I'm a junior programmer.
+I'm a junior programmer.  :heart:
